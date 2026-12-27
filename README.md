@@ -24,7 +24,7 @@ What's left of Rust-Off Mfg. Co., a small polish company from Windsor, N.Y. and 
 
 Sources for everything are at the bottom of the page.
 
-The photos are cropped and turned upright. On the 1927 clippings, the colored search highlights were removed. The drop was traced from the label.
+The photos are cropped and turned upright. On the 1927 clippings, the colored search highlights were removed. The drop was traced from the label. The family story is that Ben drew the original.
 
 ## Know something?
 
