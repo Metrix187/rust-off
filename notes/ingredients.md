@@ -44,15 +44,15 @@ The papers (**Document**, in [images](../images/)): in late 1979 Rust-Off in Bos
 - **Inference:** the clear glass bottle makes hydrofluoric acid and bifluoride very unlikely in the **Windsor** product. They eat glass, and the glass in the photo is not obviously frosted. Glass rules out no other acid here. Oxalic, phosphoric, citric, hydrochloric and sulfuric acid can all be kept in glass.
 - **Document:** two modern HDPE charts rate the plastic well for oxalic, phosphoric, hydrochloric **and** hydrofluoric acid at the strengths they list ([Th. Geyer](https://www.thgeyer.com/fileadmin/media/labor/en/pdfs/downloads/produktinfos-kompatibilitaetslisten/th-geyer-chemical-resistance-of-ldpe-hdpe-pp.pdf), [INEOS](https://safety.net.technion.ac.il/files/2025/07/ineos-hdpe-chemical-resistance-guide.pdf)).
 - **Inference:** so HDPE does not pick out one acid. It also means the glass argument against hydrofluoric acid **does not carry over to the Boswell bottle**. The porcelain claim and a silica powder still argue against it there.
-- **Document:** the Geyer chart rates HDPE poor or worse for nitrobenzene and dichlorobenzene. INEOS rates nitrobenzene as fine at room temperature but not when hot.
-- **Inference:** a lot of either solvent is a little less likely in the plastic bottle. A small amount cannot be ruled out.
+- **Document:** the Geyer chart rates HDPE poor or worse for nitrobenzene and dichlorobenzene. INEOS rates both unsatisfactory, even at room temperature.
+- **Inference:** a lot of either one is a little less likely in the plastic bottle. A small amount cannot be ruled out.
 - **Inference:** the change to plastic may only mean it was cheaper, lighter and harder to break. It does not show a new recipe.
 
 ### Child-resistant caps
 
 What the law required (**Document**):
-- The [1973 federal list](https://www.govinfo.gov/content/pkg/FR-1973-08-07/pdf/FR-1973-08-07.pdf) (38 Federal Register 21247 to 21249, August 7, 1973) includes, among household products, those with 10 percent or more sulfuric acid, 10 percent or more turpentine, or enough lye (sodium or potassium hydroxide).
-- The [current list](https://www.law.cornell.edu/cfr/text/16/1700.14) (16 CFR 1700.14) also covers wood alcohol, antifreeze (ethylene glycol), some petroleum-based liquids and paint solvents.
+- The [1973 federal list](https://www.govinfo.gov/content/pkg/FR-1973-08-07/pdf/FR-1973-08-07.pdf) (38 Federal Register 21247 to 21249, August 7, 1973) includes, among household products, those with 10 percent or more sulfuric acid, 10 percent or more turpentine, enough lye (sodium or potassium hydroxide), 4 percent or more wood alcohol, and some petroleum-based furniture polishes and lighter fuels.
+- The [current list](https://www.law.cornell.edu/cfr/text/16/1700.14) (16 CFR 1700.14) has added others, such as antifreeze (ethylene glycol) and paint solvents.
 - **Oxalic, phosphoric, hydrochloric and citric acid are not named on either list.**
 - Fluoride household products were added only by a [1998 rule](https://www.govinfo.gov/content/pkg/FR-1998-06-02/html/98-14449.htm). That rule mentions a child's death from a rust remover with hydrofluoric acid and ammonium bifluoride.
 - Companies may use these caps when they do not have to, according to the [safety commission today](https://www.cpsc.gov/Regulations-Laws--Standards/Statutes/Poison-Prevention-Packaging-Act/PPPA-FAQ).
@@ -67,8 +67,8 @@ What that suggests (**Inference**):
 ### The cap liner
 
 - **Inference:** "PV" probably means pulp and vinyl, a common liner of paper pulp faced with vinyl. The invoice does not spell it out.
-- **Document:** a packaging company describes that liner as suited to [mild acids, oils and water-based products](https://www.berlinpackaging.com/20-400-white-pp-plastic-child-resistant-capable-screw-top-caps-with-pulp-vinyl-liner-x20-400cr/), and not to active hydrocarbons or bleach.
-- **Inference:** this fits a water-based, mildly acidic polish and leans a little against a very strong acid or a mostly solvent product. It is weak evidence, since small companies often used stock caps.
+- **Document:** a packaging company describes that liner as suited to [mild acids, solvents, oils and water-based products](https://www.berlinpackaging.com/20-400-white-pp-plastic-child-resistant-capable-screw-top-caps-with-pulp-vinyl-liner-x20-400cr/), and not to active hydrocarbons or bleach.
+- **Inference:** this fits a water-based, mildly acidic polish and leans a little against a very strong acid. It is weak evidence, since small companies often used stock caps.
 
 ### The Boswell label wording
 
@@ -95,7 +95,7 @@ Everything under a source is **Document** unless marked.
    Water, oxalic acid to dissolve corrosion, tripoli powder to polish, and nitrobenzene ("oil of mirbane") to leave a film and stop the powder settling into a hard mass. The closest match found. It does not mention porcelain. No link to Rust-Off was found.
 2. **Milton A. Lesser, article on metal polishes, Soap and Sanitary Chemicals, vol. 22, no. 12, December 1946, pages 147 and 153.** https://archive.org/details/sim_soap-cosmetics-chemical-specialties_1946-12_22_12
    Describes a silica and oxalic acid powder for dissolving rust on chrome and nickel. Lists ammonia, ammonium oxalate, cream of tartar and oxalic acid as important polish chemicals. Says products over 10 percent oxalic acid needed a poison label.
-3. **Dr. C. A. Tyler, "Metal Polishes," Soap, vol. 15, no. 9, September 1939, pages 89 to 92.** https://archive.org/details/sim_soap-cosmetics-chemical-specialties_1939-09_15_9
+3. **Dr. C. A. Tyler, "Metal Polishes," Soap, vol. 15, no. 9, September 1939, pages 90 to 92.** https://archive.org/details/sim_soap-cosmetics-chemical-specialties_1939-09_15_9
    Page 91 describes a mostly silica powder with oxalic acid for rust spots on chrome and nickel. The author thought it suited nickel better than chrome. The same page describes a chrome cleaner with tripoli, ammonium oxalate, soap, pine oil, mineral oil and water (family 2).
 4. **US Patent 3,214,380, William J. Gangwisch, Colgate-Palmolive, filed September 4, 1962, granted October 26, 1965.** https://patents.google.com/patent/US3214380A/en
    A strongly acidic liquid cleaner of oxalic acid, fine silica, detergent and water, for hard surfaces such as porcelain sinks. It shows the same pair used on porcelain in the 1960s. One difference: it was designed not to settle.
