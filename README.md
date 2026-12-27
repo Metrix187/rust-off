@@ -9,6 +9,7 @@ What's left of Rust-Off Mfg. Co., a small polish company from Windsor, N.Y. and 
 ## The short version
 
 - Two papers from December 1979 name Ben with the company. He ordered 10,000 bottles and 10,000 caps for it at R.D. 1, Box 53A, Boswell.
+- I remember thousands of unlabeled bottles in the basement, and the lids.
 - An old video shows a box with at least 20 bottles, sheets of unused labels and a printed Rust-Off receipt book.
 - The label was used in Windsor, N.Y. first (probably), then Boswell, PA. Ben lived in both.
 - An older company with exactly the same name was in Buffalo, N.Y. by 1920. No link to Ben has been found.
